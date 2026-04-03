@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+cadquery
+build123d
+pydantic
+supabase
